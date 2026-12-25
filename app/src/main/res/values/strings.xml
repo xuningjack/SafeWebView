@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeWebView</string>
+    <string name="btn_offline_demo">Offline Demo</string>
+    <string name="btn_online_https">Online HTTPS</string>
+    <string name="btn_security_probe">Security Test</string>
+    <string name="btn_diagnostics">WebKit Info</string>
+    <string name="status_ready">Ready</string>
+</resources>

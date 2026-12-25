@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeWebView Offline Workbench</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>SafeWebView 2.0</h1>
+    <p class="subtitle">Served via Virtual HTTPS (<code>https://appassets.jack.local</code>) with zero <code>file://</code> privileges.</p>
+
+    <section class="panel">
+      <h2>1. Origin-Isolated JSBridge</h2>
+      <button id="btnPing">Send Secure Message to Native</button>
+      <pre id="bridgeLog">Waiting for message...</pre>
+    </section>
+
+    <section class="panel">
+      <h2>2. Security Firewall Verification</h2>
+      <div class="actions">
+        <a class="btn-danger" href="file:///etc/hosts">Test file:// Block</a>
+        <a class="btn-danger" href="intent://scan/#Intent;scheme=demo;end">Test intent:// Block</a>
+        <a class="btn-danger" href="javascript:alert('xss')">Test javascript: Block</a>
+      </div>
+    </section>
+
+    <footer id="perfFooter">DOM Ready: measuring...</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

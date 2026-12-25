@@ -1,8 +1,12 @@
-.gradle
+.gradle/
+/.kotlin/
 /local.properties
-/.idea/workspace.xml
-/.idea/libraries
+/.idea/
 .DS_Store
-/build
-/.idea
+/build/
+/app/build/
+/library/build/
 *.iml
+*.apk
+*.aab
+*.aar
